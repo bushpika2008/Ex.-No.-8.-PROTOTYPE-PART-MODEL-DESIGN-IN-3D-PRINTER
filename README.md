@@ -50,7 +50,7 @@
 
 
 ### Name:BUSHPIKA C
-### Register Number:212225230038s
+### Register Number:212225230038
 
 
 ## RESULT:
