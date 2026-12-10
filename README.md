@@ -49,8 +49,9 @@
 <img width="1183" height="631" alt="image" src="https://github.com/user-attachments/assets/4cdba065-34a3-478d-b7e4-298d4e416065" />
 
 
-### Name:AARTHI B
-### Register Number:212225230001
+### Name:BUSHPIKA C
+### Register Number:212225230038s
+
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
